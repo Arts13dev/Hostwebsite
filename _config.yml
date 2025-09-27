@@ -1,0 +1,53 @@
+# GitHub Pages configuration
+title: SmartTech & Beauty Store
+description: Your one-stop shop for the latest tech and finest beauty products
+url: https://yourusername.github.io
+baseurl: /your-repo-name
+
+# Build settings
+markdown: kramdown
+highlighter: rouge
+permalink: pretty
+
+# Plugins
+plugins:
+  - jekyll-feed
+  - jekyll-sitemap
+  - jekyll-seo-tag
+
+# Exclude files from processing
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor
+  - config/
+  - database/
+  - admin/
+  - api/
+  - includes/
+  - uploads/
+  - "*.php"
+  - "*.sql"
+  - test_*.php
+  - diagnostic.php
+
+# Include files that would normally be excluded
+include:
+  - .htaccess
+  - _pages
+
+# Collections
+collections:
+  pages:
+    output: true
+    permalink: /:name/
+
+# Default layouts
+defaults:
+  - scope:
+      path: ""
+      type: "pages"
+    values:
+      layout: "default"
